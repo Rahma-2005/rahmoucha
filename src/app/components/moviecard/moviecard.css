@@ -1,0 +1,31 @@
+.card{
+    margin-top: 20px;
+    display: flex;
+    background-color: burlywood;
+    gap: 20px;
+}
+h5{
+    color: rgb(59, 58, 58);
+    font-size: 20px;
+    text-decoration: solid underline;
+    font-family: 'Times New Roman', Times, serif;
+}
+p{
+    color: rgb(59, 58, 58);
+    font-size: 20px;
+    text-decoration: solid ;
+    font-family: 'Times New Roman', Times, serif;
+
+}
+button{
+    border-radius: 10px;
+    background-color: cornflowerblue;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+    cursor: pointer;
+}
+button:disabled{
+    background-color: grey;
+    color: darkgrey;
+    cursor: not-allowed;
+}

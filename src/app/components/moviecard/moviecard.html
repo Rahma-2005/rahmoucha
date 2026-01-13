@@ -1,0 +1,16 @@
+@if (selectedmovie) {
+    <div class="card" >
+        <div class="image">
+            <img src="https://image.tmdb.org/t/p/w500/{{selectedmovie.backdrop_path}}" class="card-img-top" alt="...">
+        </div> 
+  <div class="card-body" >
+    <h5 class="card-title">Title : {{selectedmovie.title}}</h5>
+    <h5 class="card-title">Original Language : {{selectedmovie.original_language}}</h5>
+    <button (click)="addtowishlist(selectedmovie)" [disabled]="buttonDisabled">Add to wishlist</button>
+    <p class="card-title" [ngStyle]="{'color':'black'}">Description : </p>
+    <p>{{selectedmovie.overview}}</p>
+  </div>
+</div>
+
+}
+

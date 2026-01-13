@@ -1,0 +1,10 @@
+<div class="movies">
+@for (movie of service.movielist; track $index) {
+    <div class="card" >
+  <img src="https://image.tmdb.org/t/p/w500/{{movie.backdrop_path}}" class="card-img-top" alt="...">
+  <div class="card-body" (click)="navigateTo(movie.id)">
+    <h5 class="card-title">{{movie.title}}</h5>
+  </div>
+</div>
+}
+</div>

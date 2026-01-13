@@ -1,0 +1,21 @@
+.headbar{
+    display: flex;
+    background-color: beige;
+    color: black;
+}
+button{
+    border-radius: 20px;
+    color: burlywood;
+    cursor: pointer;
+    width: 160px;
+    height: 50px;
+    margin-top: 50px;
+    margin-left: 1500px;
+}
+h4{
+    background-color: burlywood;
+    color: black;
+    font-size: 30px;
+    border-radius: 10px;
+    font-family: 'Times New Roman', Times, serif;
+}
